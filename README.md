@@ -1,3 +1,13 @@
+# Python Escape Room: CODE RED
+
+A browser game in Kazakh for reviewing Python basics: 5 stages, 15 questions, a 10-minute timer, hints and scoring. No installation or server needed.
+
+**Play:** https://wedstudioturkestan.github.io/python-escape-room-kz/
+
+License: [MIT](LICENSE)
+
+---
+
 # Python Escape Room — CODE RED (тексерілген нұсқа)
 
 5 кезең, 15 тексерілген Python сұрағы, 10 минут. Интерфейс қазақша.
